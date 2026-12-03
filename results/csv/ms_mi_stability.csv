@@ -1,0 +1,5 @@
+comparison,tau,p
+"Easy benchmark, kNN vs binning",0.7865612648221344,1.8414945261222707e-09
+"Hard benchmark, kNN vs binning",0.7707509881422926,5.274612694548847e-09
+"Easy vs hard benchmark, kNN estimator",0.5177865612648221,0.0003516535279525699
+"Easy vs hard benchmark, binning estimator",0.391304347826087,0.008538262676192676

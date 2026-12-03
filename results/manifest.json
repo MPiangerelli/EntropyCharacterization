@@ -1,0 +1,77 @@
+{
+  "status": "complete",
+  "scope": "feature_extraction_only",
+  "data_root": "data",
+  "datasets": [
+    "easy",
+    "hard",
+    "eeg",
+    "hrv",
+    "gait"
+  ],
+  "configuration": {
+    "easy": {
+      "mse_scales": 10,
+      "ordinal_order": 5,
+      "dispersion_order": 3,
+      "wavelet_level": 6,
+      "wavelet_mode": "symmetric"
+    },
+    "hard": {
+      "mse_scales": 10,
+      "ordinal_order": 5,
+      "dispersion_order": 3,
+      "wavelet_level": 6,
+      "wavelet_mode": "symmetric"
+    },
+    "eeg": {
+      "mse_scales": 10,
+      "ordinal_order": 5,
+      "dispersion_order": 3,
+      "wavelet_level": 6,
+      "wavelet_mode": "symmetric"
+    },
+    "hrv": {
+      "mse_scales": 10,
+      "ordinal_order": 5,
+      "dispersion_order": 3,
+      "wavelet_level": 6,
+      "wavelet_mode": "symmetric"
+    },
+    "gait": {
+      "mse_scales": 4,
+      "ordinal_order": 3,
+      "dispersion_order": 2,
+      "wavelet_level": 4,
+      "wavelet_mode": "symmetric"
+    }
+  },
+  "configuration_version": "2026-12-03",
+  "python": "3.9.13 (v3.9.13:6de2ca5339, May 17 2022, 11:37:23) \n[Clang 13.0.0 (clang-1300.0.29.30)]",
+  "platform": "macOS-26.6.1-arm64-arm-64bit",
+  "packages": {
+    "numpy": "1.23.5",
+    "scipy": "1.13.1",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "ripser": "0.6.14",
+    "PyWavelets": "1.6.0"
+  },
+  "outputs": {
+    "features/features_easy.csv": "2a2aee5189322222cd9aee67e15405a829d1758b065f2f724656518b5f68a3fd",
+    "features/metadata_easy.csv": "6714f12a00bf8f5d6926180823b32ab9c5a1426c83a6bbbbe019edef4a9ff62b",
+    "features/exclusions_easy.csv": "254e3b4626655c85848e8793483cf4e789897c556a0a21bab31bf74a016458cc",
+    "features/features_hard.csv": "05495f56d69564fdb7e6335dcc81e5be5f515da9a319cdbfc1edb01fc7ca6f78",
+    "features/metadata_hard.csv": "5815b7161e03f959674b3167f70f43b3824f438840455f4be386a19e3b86d171",
+    "features/exclusions_hard.csv": "254e3b4626655c85848e8793483cf4e789897c556a0a21bab31bf74a016458cc",
+    "features/features_eeg.csv": "07eb70e57c9fe73e93c21b026affc2e84c1f04814cf69ced5ff0acd95b027b0b",
+    "features/metadata_eeg.csv": "ec5c2068a6eaffb631db027838f50c3ad7c316a51cdc710b5752175bd254e649",
+    "features/exclusions_eeg.csv": "254e3b4626655c85848e8793483cf4e789897c556a0a21bab31bf74a016458cc",
+    "features/features_hrv.csv": "16f212c75cce04f691eba23955323216d091061a54c612ae8bc2495ff097a999",
+    "features/metadata_hrv.csv": "0bc187d089a4b50b74f8e31df9cd9973b0deb22b2d5ae5c211701c34654b1852",
+    "features/exclusions_hrv.csv": "254e3b4626655c85848e8793483cf4e789897c556a0a21bab31bf74a016458cc",
+    "features/features_gait.csv": "80e9dd730498b329eb176522906df70cdac1cbd1b55c9778632ec1d6b1ecaa64",
+    "features/metadata_gait.csv": "80f0a9469fa0dfd0e41d883fdbdff96d6bf00eba7ec5a6b6de7cd64a8fed5204",
+    "features/exclusions_gait.csv": "ca296e102cbaadc5dcea0df3f24c56afa5f5b5c6c974a7706cec1d5d0a83b918"
+  }
+}

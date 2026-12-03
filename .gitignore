@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+figures/
+results/validation/
+data/eeg_bonn/
+data/hrv/
+data/gait/

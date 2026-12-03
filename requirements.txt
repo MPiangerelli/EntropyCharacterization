@@ -1,0 +1,10 @@
+numpy==1.23.5
+scipy==1.13.1
+pandas==2.3.3
+scikit-learn==1.6.1
+matplotlib==3.9.4
+ripser==0.6.14
+PyWavelets==1.6.0
+umap-learn==0.5.12
+statsmodels==0.14.6
+joblib==1.5.3

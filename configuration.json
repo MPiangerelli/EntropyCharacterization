@@ -1,0 +1,47 @@
+{
+  "version": "2026-12-03",
+  "ApEn": {
+    "definition": "Phi(m)-Phi(m+1), without absolute value",
+    "m": 2,
+    "r": "0.2 * std(fast_signal, ddof=0) + 1e-12",
+    "self_matches": true,
+    "inclusive_threshold": true
+  },
+  "FuzzyEn": {
+    "m": 2,
+    "n": 2,
+    "starts_both_orders": "N-m",
+    "membership": "exp(-(d**n)/r)",
+    "r": "0.2 * std(fast_signal, ddof=0) + 1e-12",
+    "local_template_centering": true,
+    "numerics": "log_mean_exp",
+    "units_and_global_preprocessing": "unchanged; RR and strides in seconds"
+  },
+  "Wavelet": {
+    "wavelet": "db4",
+    "mode": "symmetric",
+    "default_level": "min(6, dwt_max_level(N, db4_filter_length))",
+    "gait_level": 4,
+    "other_datasets_level": 6,
+    "normalization": "ln(number_of_bands)",
+    "additional_centering": false
+  },
+  "MSE": {
+    "gait_requested_scales": 4,
+    "other_requested_scales": 10,
+    "minimum_coarse_length": 30,
+    "summaries": "finite scales only",
+    "insufficient_slope": "NaN"
+  },
+  "ordinal_order": {
+    "gait": 3,
+    "other_datasets": 5
+  },
+  "quadratic_signal_length_cap": 300,
+  "dispersion_order": {
+    "gait": 2,
+    "other_datasets": 3,
+    "classes": 6,
+    "reason": "c**m < N: 36 patterns for 127 vectors on gait (216 with m=3)"
+  }
+}
