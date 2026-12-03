@@ -3,7 +3,7 @@
 Code and result tables of the paper
 
 > M. Piangerelli, *Beyond Single Measures: A Comparative, Model-Agnostic
-> Evaluation of 23 Entropy and Complexity Descriptors*.
+> Evaluation of Entropy and Complexity Descriptors*.
 
 The pipeline computes 23 entropy and complexity descriptors on two synthetic
 benchmarks and three physiological datasets, and evaluates them with mutual
